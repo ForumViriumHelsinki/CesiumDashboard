@@ -7,7 +7,7 @@ import * as Cesium from "cesium";
 
 const store = useStateStore();
 const { blackWhiteBackground } = storeToRefs(store);
-const showHelp = defineModel<boolean>("showHelp", { local: true, default: false });
+const showHelp = defineModel<boolean>("showHelp", { default: false });
 
 const flyToArea1 = () => {
     // Fly camera to Lönnrotinkatu

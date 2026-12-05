@@ -52,13 +52,10 @@ interface SelectedFeature {
     layerName?: string;
 }
 
-const selectedFeature = defineModel<SelectedFeature>("selectedFeature", {
-    local: true,
-});
+const selectedFeature = defineModel<SelectedFeature>("selectedFeature");
 
 const setLighting = (tileset: Cesium.Cesium3DTileset) => {
     tileset.imageBasedLighting.imageBasedLightingFactor = new Cesium.Cartesian2(1.0, 1.0);
-    tileset.imageBasedLighting.luminanceAtZenith = 1;
 };
 
 const addConditionLayers = (store: StoreType) => {
