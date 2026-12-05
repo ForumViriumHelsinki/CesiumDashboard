@@ -19,7 +19,6 @@ const sideBarWidth = 256;
 const timeCol = "timestamp";
 
 const dragging = defineModel<boolean>("dragging", {
-    local: true,
     default: false,
 });
 
@@ -28,9 +27,7 @@ interface visibleAttr {
     attribute: string;
 }
 
-const visible = defineModel<visibleAttr>("visible", {
-    local: true,
-});
+const visible = defineModel<visibleAttr>("visible");
 
 export interface AttributePopoverProps {
     posX?: number;
@@ -155,8 +152,8 @@ const position = computed(() => {
     return [x, y];
 });
 
-const dragStartPosition = defineModel<number[]>("dragStartPosition", { local: true });
-const userPosition = defineModel<number[]>("userPosition", { local: true });
+const dragStartPosition = defineModel<number[]>("dragStartPosition");
+const userPosition = defineModel<number[]>("userPosition");
 
 const props = defineProps<AttributePopoverProps>();
 

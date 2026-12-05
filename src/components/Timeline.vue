@@ -84,23 +84,18 @@ onDeactivated(() => {
 
 const props = defineProps<TimelineProps>();
 const selectedTime = defineModel<Dayjs>("selectedTime", {
-    default: dayjs(),
-    local: true,
+    default: () => dayjs(),
 });
 
 const maybeSliding = defineModel<boolean>("maybeSliding", {
     default: false,
-    local: true,
 });
 
 const sliding = defineModel<boolean>("sliding", {
     default: false,
-    local: true,
 });
 
-const containerWidth = defineModel<number | undefined>("containerWidth", {
-    local: true,
-});
+const containerWidth = defineModel<number | undefined>("containerWidth");
 
 const handleSlideStart = useDebounceFn(
     (val: boolean) => {
@@ -118,8 +113,7 @@ watch(selectedTime, () => {
 });
 
 const slidePos = defineModel<number[]>("slidePos", {
-    default: [0, 0],
-    local: true,
+    default: () => [0, 0],
 });
 
 const onSlide = (evt: MouseEvent) => {

@@ -27,17 +27,8 @@ export interface LayerItemProps {
     enabled: boolean;
 }
 
-const props = defineModel<LayerItemProps>({
-    default: {
-        expanded: false,
-        hasConfig: false,
-        opacity: 0.5,
-        isAggregated: false,
-        colorScheme: "RdYlGn",
-        attributes: [],
-    },
-    local: true,
-});
+// SideMenu always binds v-model, so the old object default never applied.
+const props = defineModel<LayerItemProps>({ required: true });
 
 const toggleExpandConfig = () => {
     props.value.expanded = !props.value.expanded;
