@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/ForumViriumHelsinki/CesiumDashboard/compare/v0.6.0...v0.6.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **build:** upgrade plugin-vue and vue-tsc so the image builds ([#61](https://github.com/ForumViriumHelsinki/CesiumDashboard/issues/61)) ([96e5434](https://github.com/ForumViriumHelsinki/CesiumDashboard/commit/96e5434ed81582486b6826137fb15fe7fc06fc1e))
+
 ## [0.6.0](https://github.com/ForumViriumHelsinki/CesiumDashboard/compare/v0.5.1...v0.6.0) (2026-12-05)
 
 
