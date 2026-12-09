@@ -6,6 +6,11 @@ on:
     - "main"
     tags:
     - "v*.*.*"
+  # Build both platforms on PRs too (push is off for pull_request), so a
+  # Dockerfile change is tested before it reaches main.
+  pull_request:
+    branches:
+    - "main"
 
 env:
   REGISTRY: ghcr.io
