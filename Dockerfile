@@ -1,4 +1,7 @@
-FROM node:21-alpine as build
+# The build output is static files, so build once on the runner's own
+# platform; only the nginx stage is per-architecture. Building under QEMU
+# for arm64 ran for hours.
+FROM --platform=$BUILDPLATFORM node:21-alpine AS build
 
 WORKDIR /app
 
