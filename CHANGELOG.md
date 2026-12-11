@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/ForumViriumHelsinki/CesiumDashboard/compare/v0.6.1...v0.6.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **build:** build the static bundle on the runner's platform ([#63](https://github.com/ForumViriumHelsinki/CesiumDashboard/issues/63)) ([af2689a](https://github.com/ForumViriumHelsinki/CesiumDashboard/commit/af2689a47475b1afda25c23f910f39e9b0440fc7))
+
 ## [0.6.1](https://github.com/ForumViriumHelsinki/CesiumDashboard/compare/v0.6.0...v0.6.1) (2026-12-08)
 
 
